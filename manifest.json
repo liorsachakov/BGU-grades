@@ -4,7 +4,6 @@
   "description": "generate and view grade distributions for BGU courses.",
   "version": "1.0.0",
   "permissions": [
-    "tabs",
     "activeTab",
     "scripting",
     "downloads"
